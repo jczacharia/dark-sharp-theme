@@ -171,8 +171,8 @@
     "*.defaultLibrary": {"italic": true},
 
     // ═══ Global (language-agnostic) ═══
-    "namespace": {"foreground": "#999EAB"},
-    "generic": {"foreground": "#AFB4C1"},
+    "namespace": {"foreground": "#CCCCCC"},
+    "generic": {"foreground": "#CCCCCC"},
     "module": {"foreground": "#DCDCDC"},
     "comment": {"foreground": "#757882"},
     "string": {"foreground": "#CDA48C"},
@@ -282,6 +282,7 @@
 
     // ═══ Rust — rust-analyzer (roles mirror C#: struct≈class, trait≈interface) ═══
     // rust-analyzer's default fallback maps *.mutable → markup.underline; kill it
+    "namespace:rust": {"foreground": "#4EC9B0", "fontStyle": ""},
     "*.mutable:rust": {"underline": false},
     // ── types ──
     "struct:rust": {"foreground": "#4EC9B0"},
