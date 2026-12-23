@@ -182,6 +182,10 @@
     "keyword": {"foreground": "#569CD6"},
     "label": {"foreground": "#DEDEDE"},
 
+    // Shellscript
+    "*.defaultLibrary:shellscript": {"fontStyle": ""},
+    "function.declaration:shellscript": {"foreground": "#86C691", "fontStyle": ""},
+
     // ═══ C# — Roslyn (cannot bleed into TS) ═══
     // ── types ──
     "class:csharp": {"foreground": "#4EC9B0"},
