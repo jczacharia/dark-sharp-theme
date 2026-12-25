@@ -1,8 +1,8 @@
 {
   "name": "dark-sharp-theme",
   "displayName": "Dark Sharp",
-  "description": "A sharp dark theme built for Angular, .NET, and Rust developers — full semantic token support with consistent colors across C#, Angular templates, and Rust.",
-  "version": "1.2.1",
+  "description": "A sharp dark theme built for Effect-TS, Rust, .NET, and Angular developers — full semantic token support with consistent colors across C#, Angular templates, and Rust.",
+  "version": "1.2.2",
   "publisher": "jczacharia",
   "license": "MIT",
   "icon": "icon.png",
@@ -15,20 +15,19 @@
   "keywords": [
     "theme",
     "dark",
+    "dark+",
+    "dark++",
     "dark theme",
-    "color-theme",
     "sharp",
+    "effect",
+    "effect-ts",
     "angular",
+    "ng",
     "dotnet",
     ".net",
     "csharp",
     "c#",
-    "semantic",
-    "semantic tokens",
-    "typescript",
-    "rust",
-    "rust-analyzer",
-    "toml"
+    "rust"
   ],
   "galleryBanner": {
     "color": "#1e1e1e",
