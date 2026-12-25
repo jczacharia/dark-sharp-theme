@@ -2,7 +2,7 @@
   "name": "dark-sharp-theme",
   "displayName": "Dark Sharp",
   "description": "A sharp dark theme built for Angular, .NET, and Rust developers — full semantic token support with consistent colors across C#, Angular templates, and Rust.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "publisher": "jczacharia",
   "license": "MIT",
   "icon": "icon.png",

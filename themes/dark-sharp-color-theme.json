@@ -173,7 +173,7 @@
     // ═══ Global (language-agnostic) ═══
     "namespace": {"foreground": "#CCCCCC"},
     "generic": {"foreground": "#CCCCCC"},
-    "module": {"foreground": "#DCDCDC"},
+    "module": {"foreground": "#CCCCCC"},
     "comment": {"foreground": "#757882"},
     "string": {"foreground": "#CDA48C"},
     "number": {"foreground": "#AEEA00"},
@@ -273,7 +273,9 @@
     "interface:typescript": {"foreground": "#B8D7A3"},
     "enum:typescript": {"foreground": "#D7BA7D", "bold": true},
     "enumMember:typescript": {"foreground": "#4EC9B0"},
-    "type:typescript": {"foreground": "#B8D7A3", "italic": true},
+    "type:typescript": {"foreground": "#B8D7A3"},
+    "type.readonly:typescript": {"foreground": "#4EC9B0"},
+    "type.declaration:typescript": {"foreground": "#B8D7A3"},
     "typeParameter:typescript": {"foreground": "#86C691", "bold": true},
     "variable:typescript": {"foreground": "#9CDCFE"},
     "variable.readonly:typescript": {"foreground": "#4FC1FF"},
@@ -552,6 +554,14 @@
     {
       "scope": ["keyword.operator.arrow"],
       "settings": {"fontStyle": ""}
+    },
+    {
+      "scope": ["keyword.operator.new"],
+      "settings": {"foreground": "#569CD6", "fontStyle": "italic"}
+    },
+    {
+      "scope": ["variable.other.object", "variable.other.readwrite.alias"],
+      "settings": {"foreground": "#CCCCCC"}
     },
     {
       "scope": [
